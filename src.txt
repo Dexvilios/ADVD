@@ -1,1 +1,2 @@
-
+https://raw.githubusercontent.com/abbasdvd3/clash/refs/heads/main/v2ray/socks5
+https://raw.githubusercontent.com/abbasdvd3/clash/refs/heads/main/v2ray/C2
